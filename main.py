@@ -1,11 +1,6 @@
 import os
 
-# Revised: tighter texting voice, respawn joke, ceramic punchline.
-LINE = (
-    "3pm. it's me, your mug. empty since lunch. you've checked me "
-    "four times like coffee respawns. i'm ceramic, not a game. "
-    "refill me, hero."
-)
+LINE = "3:00 PM. it's your mug. empty since lunch, and you've peered in 4x like coffee respawns. i'm ceramic, not a loot drop. refill me."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
