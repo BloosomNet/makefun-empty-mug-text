@@ -1,9 +1,10 @@
 import os
 
+# Revised line: sharper texting voice, keeps the 3 PM empty-mug refill plea.
 LINE = (
-    "3pm. your mug: empty. you've lifted me four times hoping i'd "
-    "refilled myself. love the optimism, but refill me before you "
-    "try a fifth."
+    "3pm. your mug here: empty since lunch. you've lifted me four "
+    "times hoping coffee respawns. it doesn't. i'm a mug, not a "
+    "game. refill me."
 )
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
